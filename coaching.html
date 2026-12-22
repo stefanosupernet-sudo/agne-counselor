@@ -153,6 +153,14 @@ html.js .rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,tr
 html.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}.bar{display:none}}
 
+
+.legal-footer{display:block!important;text-align:center;padding:28px 22px 8px;margin-top:20px;border-top:1px solid var(--line)}
+.legal-footer .legal-title{font-family:var(--head);font-weight:700;font-size:1.05rem;color:var(--ink);margin:0 0 14px;letter-spacing:-.01em}
+.legal-footer .legal-disclaimer{font-style:italic;font-size:.92rem;line-height:1.65;color:var(--ink);max-width:52ch;margin:0 auto 16px}
+.legal-footer .legal-links{font-size:.9rem;margin:0}
+.legal-footer .legal-links a{color:#5a8fa8;text-decoration:none;font-weight:500}
+.legal-footer .legal-links a:hover{text-decoration:underline;color:var(--indigo)}
+
 </style>
 <script src="js/cookie-consent.js"></script>
 <!--seo-ld-->
@@ -406,7 +414,19 @@ html.js .rv.in{opacity:1;transform:none}
 <a href="https://stefanosupernet-sudo.github.io/agne-counselor/"><img class="logo" src="img/logo%20web%20nuovo.png" alt="Agne Bejeryte" width="96" height="30"></a>
 <span>Coaching nutrizionale · Metodo MCS · <a href="https://wa.me/393463934678" target="_blank" rel="noopener">+39 346 393 4678</a></span>
 </div>
-<div class="wrap" style="padding-top:8px;font-size:.85rem"><a href="cookie-policy.html">Politica dei cookie</a> · <a href="#" onclick="if(window.agneCookieConsent){agneCookieConsent.reopen();return false}">Gestisci cookie</a></div>
+
+<div class="wrap legal-footer">
+  <p class="legal-title">2023 – Agne Bejeryte – P.IVA 04487840987</p>
+  <p class="legal-disclaimer">L’attività di coaching nutrizionale è esercitata ai sensi della Legge 4/2013 sulle professioni non organizzate in ordini o collegi. Non si tratta di attività sanitaria e non sostituisce il lavoro di professionisti abilitati alla prescrizione di diete o piani nutrizionali personalizzati.</p>
+  <p class="legal-links">
+    <a href="privacy-policy.html">Privacy policy</a>
+    <span aria-hidden="true"> – </span>
+    <a href="cookie-policy.html">Cookie policy</a>
+    <span aria-hidden="true"> · </span>
+    <a href="#" onclick="if(window.agneCookieConsent){agneCookieConsent.reopen();return false}">Gestisci cookie</a>
+  </p>
+</div>
+
 </footer>
 <script>
 (function(){
