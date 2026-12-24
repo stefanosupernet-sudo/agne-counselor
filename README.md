@@ -7,6 +7,6 @@ Sito web della coach nutrizionale Agne Bejeryte.
 ## Contenuti
 
 - Home: percorso, Metodo MCS, FAQ, contatti WhatsApp
-- Coaching, Metodo MCS, Percorso, FAQ
+- Coaching, Fame emotiva, Metodo MCS, Percorso, FAQ
 
 Telefono / WhatsApp: **+39 346 393 4678**
